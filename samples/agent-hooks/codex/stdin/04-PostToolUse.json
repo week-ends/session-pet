@@ -1,0 +1,1 @@
+{"session_id":"thr_fake_0001","cwd":"/tmp/fake-proj","hook_event_name":"PostToolUse","turn_id":"turn_1","tool_name":"Bash","tool_use_id":"call_1","tool_input":{"command":"SECRET-COMMAND"},"tool_response":"SECRET-OUTPUT"}

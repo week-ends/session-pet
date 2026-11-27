@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS usage_daily (
+  day TEXT NOT NULL,
+  feature TEXT NOT NULL,
+  installs INTEGER NOT NULL DEFAULT 0,
+  events INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, feature)
+) WITHOUT ROWID;

@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+build/
+dist/
+cache/
+captures/
+local-skin-src/
+store-src/
+summarizer/
+node_modules/
+*.key
+*.p12
+*.pass
+*.sessionpet-skin
+*.sessionpet-update

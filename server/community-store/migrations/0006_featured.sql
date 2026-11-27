@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS skin_featured (
+  skin_id TEXT PRIMARY KEY,
+  featured_at TEXT NOT NULL
+) WITHOUT ROWID;

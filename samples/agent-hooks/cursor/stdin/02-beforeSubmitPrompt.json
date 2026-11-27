@@ -1,0 +1,1 @@
+{"conversation_id":"conv-fake-0001","generation_id":"gen_1","model":"fake","cursor_version":"3.21.16","workspace_roots":["/tmp/fake-proj"],"user_email":"someone@example.com","transcript_path":null,"hook_event_name":"beforeSubmitPrompt","prompt":"SECRET-PROMPT-TEXT","attachments":[]}

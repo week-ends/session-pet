@@ -1,0 +1,9 @@
+{
+  "apiKey": "FAKE-GEMINI-KEY-0000",
+  "security": { "auth": { "selectedType": "gemini-api-key" } },
+  "hooks": {
+    "BeforeTool": [
+      { "matcher": "write_file|replace", "hooks": [ { "name": "security-check", "type": "command", "command": "$GEMINI_PROJECT_DIR/.gemini/hooks/security.sh", "timeout": 5000 } ] }
+    ]
+  }
+}

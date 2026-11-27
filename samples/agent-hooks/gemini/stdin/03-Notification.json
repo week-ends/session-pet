@@ -1,0 +1,1 @@
+{"session_id":"gem-fake-0001","cwd":"/tmp/fake-proj","hook_event_name":"Notification","timestamp":"2026-11-23T00:00:02Z","notification_type":"ToolPermission","message":"SECRET-MESSAGE","details":{"tool_name":"run_shell_command"}}

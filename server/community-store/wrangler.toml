@@ -1,0 +1,27 @@
+name = "sessionpet-community-store"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+MIN_APP_VERSION = "2.2.0"
+
+# id는 `npx wrangler kv namespace create STORE`가 출력한 값으로 바꾼다. 로컬 시험(wrangler dev --local)은 이 값 그대로 동작한다.
+[[kv_namespaces]]
+binding = "STORE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# 하루 1회(UTC 03:17) 공식·커뮤니티 내려받기 통계를 계산해 KV `stats:latest`에 쓴다.
+[triggers]
+crons = ["17 3 * * *"]
+
+# database_id는 `npx wrangler d1 create sessionpet-community-stats`가 출력한 값으로 바꾼다. 바인딩이 없으면 커뮤니티 내려받기는 세지 않고 통계에서 빈 객체로 나간다.
+[[d1_databases]]
+binding = "DB"
+database_name = "sessionpet-community-stats"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+# 사용 통계 이벤트(POST /event) 저장소. 바인딩이 없으면 이벤트를 검사만 하고 버린다. 데이터셋은 첫 쓰기 때 만들어진다.
+[[analytics_engine_datasets]]
+binding = "EVENTS"
+dataset = "sessionpet_events"

@@ -1,0 +1,1 @@
+{"session_id":"gem-fake-0001","cwd":"/tmp/fake-proj","hook_event_name":"AfterTool","timestamp":"2026-11-23T00:00:03Z","tool_name":"run_shell_command","tool_input":{"command":"SECRET-COMMAND"},"tool_response":{"llmContent":"SECRET-OUTPUT"}}
